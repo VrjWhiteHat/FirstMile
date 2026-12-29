@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body{background:#FAFAF8;color:#14243A;font-family:var(--font-geist-sans),system-ui,sans-serif}
+.btn{background:#3867E8;color:#fff;border-radius:12px;padding:.7rem 1.1rem;font-weight:600;cursor:pointer;display:inline-block}
+.ghost{border:1px solid #14243a22;border-radius:12px;padding:.55rem .9rem;cursor:pointer}
+.card{background:#fff;border:1px solid #14243a14;border-radius:16px;padding:1rem;box-shadow:0 1px 2px #14243a0a}
+input[type=number]{border:1px solid #14243a26;border-radius:12px;padding:.6rem;width:100%}
+:focus-visible{outline:2px solid #3867E8;outline-offset:2px}
